@@ -1,12 +1,30 @@
-# Jos-Samuel-
+### Olá, eu sou José Samuel! 👋
 
-Olá eu sou José Samuel!
+🎓 Estudante de Engenharia da Computação no **Instituto Federal da Paraíba (IFPB) - Campus Campina Grande**
+🔁 Anteriormente, cursei Engenharia Elétrica na UFCG por um ano, antes de migrar de área
 
-Sou estudante de engenharia da computação no instituto federal da paraíba do campus campina grande.
+💼 Atuo na equipe do **Observatório da Caatinga (OCA-UFCG)**, desenvolvendo painéis de dados para a plataforma **Data Nordeste** — do armazenamento em PostgreSQL à visualização em Power BI
 
-fui estudante de engenharia elétrica na UFCG durante dois anos também, porém não segui com curso.
+---
 
-Utilizo ferramentas como Power BI e python. No momento estou estudando estrutura de dados na linguagem C.
+### 🚀 O que estou fazendo agora
 
-além disso estou no curso de power BI, com intuito de fortalecer e expandir minhas habilidades com a ferramenta 
+- 📊 Aprofundando conhecimentos em **Power BI** (cursando módulo avançado da ferramenta)
+- 🧠 Estudando **Estrutura de Dados em C / Lógica e Algoritmos em Javascript**
+- 💻 Expandindo minha base para o desenvolvimento **Full Stack**, com foco em **Backend** (Node.js, APIs REST, bancos de dados)
+- 🎯 Em busca da minha primeira oportunidade como desenvolvedor
 
+---
+
+### 🛠️ Stack e ferramentas
+
+**Dados & BI:** PostgreSQL · Power BI · Python
+**Programação:** C · JavaScript (em desenvolvimento)
+**Em aprendizado:** Node.js · Express · Git & GitHub
+
+---
+
+### 📫 Como me encontrar
+
+- LinkedIn: [(https://www.linkedin.com/in/jos%C3%A9-samuel-silva-257818235/)]
+- E-mail: [jsamuelsilvamo@gmail.com]
